@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.env
+
+# PyInstaller Build Artifacts
+build/
+dist/
+*.spec
+
+# Testing
+.pytest_cache/
+
+# App Data
+history.json
+history.json.tmp
